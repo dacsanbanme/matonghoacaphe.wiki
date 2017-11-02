@@ -6,7 +6,7 @@ Khi mua mật ong nói chung và mật ong hoa cà phê nói riêng thì điều
 
 Để nhận biết được mật ong hoa cà phê nguyên chất bằng giác quan thì có thể chú ý vài điểm sau:
 
-![GIÁ MẬT ONG HOA CÀ PHÊ](https://4.bp.blogspot.com/-EkeAoNJDp3w/WfsDxVPLPwI/AAAAAAAAAJs/DOqRRteWgV89KCgb6TVdX__v3HZ2TBilQCLcBGAs/s640/mat%2Bong%2Bhoa%2Bca%2Bphe%2Bnguyen%2Bchat%2B%25282%2529.jpg)
+[giá mật ong hoa cà phê](http://www.dacsanbanme.net/2017/10/mat-ong-hoa-ca-phe.html)
 
 
 Màu sắc: Mật hoa cà phê nguyên chất thường có màu vàng sáng khi nhìn trực tiếp, khi cho vào chai thì màu vàng đậm hơn một chút.
