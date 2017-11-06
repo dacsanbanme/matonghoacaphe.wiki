@@ -21,3 +21,4 @@ Tại sao lại khuyên mọi người như vậy, bởi vì lẽ rất đơn gi
 
 Đặc Sản Ban Mê cũng đã từng liên hệ với những người thợ bắt ong rừng và được chia sẻ rằng:" mật ong rừng thời này khó kiếm lắm, muốn tìm được một tổ ong to có khi mất vài ngày để đi theo ong thợ về tổ, nói là to nhưng khi bắt cũng chỉ lấy được 2-3 lít mật. nên giá mật rừng rất cao, mua tại chỗ cũng đã là 300k/ lít rồi, khi tới tay người tiêu dùng thì chắc chắc là phải tiền triệu"/
 
+nguồn:http://www.dacsanbanme.net/2017/11/1-lit-mat-ong-nang-bao-nhieu-kg.html
