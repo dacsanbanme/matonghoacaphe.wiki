@@ -1,9 +1,10 @@
 ## 1 LÍT MẬT ONG BẰNG BAO NHIÊU KG?
 
-Để giải đáp thắc mắc cho câu hỏi 1 lít mật ong nặng bao nhiêu cân thi Đặc Sản Ban Mê cũng đã tiến hành thì nghiệm cân mật ong hoa cà phê. Kết quả như sau
+Để giải đáp thắc mắc cho câu hỏi [1 lít mật ong nặng bằng bao nhiêu kg](http://www.dacsanbanme.net/2017/11/gia-mat-ong-hoa-ca-phe-nguyen-chat.html) thi Đặc Sản Ban Mê cũng đã tiến hành thì nghiệm cân mật ong hoa cà phê. Kết quả như sau
 [1 lít mật ong nặng bao nhiêu kg](http://www.dacsanbanme.net/2017/11/1-lit-mat-ong-nang-bao-nhieu-kg.html)
 
 ![1 lít mật ong nặng bao nhiêu cân](https://1.bp.blogspot.com/-nMhmh0R8QpE/WgCLjMngfBI/AAAAAAAAAKI/m__HhR3Zhb8YGDX069VwXxwJOjZz9QDKACLcBGAs/s640/1%2Blit%2Bmat%2Bong%2Bnang%2Bbao%2Bnhieu%2Bkg.jpg)
+
 1 lít mật ong hoa cà phê nặng 1,3-1,4 kg.
 
 Đây cũng là một điều đáng lưu ý khi mọi người đi mua mật ong hoa cà phê, đó là khi mua một lít mật ong thì mọi người có thể kiểm tra mật ong này còn nguyên chất hay đã bị pha loãng, thậm chí là mật giả. khi cân thì trừ trọng lượng của bao bì thì mật ong thường nặng 1,3-1,4 kg nhé.
