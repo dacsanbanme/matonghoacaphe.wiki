@@ -15,7 +15,7 @@ Cũng từ đây chúng ta cũng có thể suy ra một cân mật ong bằng ba
 nghĩa là khoảng từ 0,714-0,769 lít.
 trên đây chúng ta đã biết [1 lít mật ong bằng bao nhiêu kg](http://www.dacsanbanme.net/2017/10/mat-ong-hoa-ca-phe.html) rồi nhé
 
-[1 cân mật  ong bằng bao nhiêu lít](http://www.dacsanbanme.net/2017/10/9-tac-dung-than-ky-cua-mat-ong-hoa-ca-phe.html) rất tốt, tuy nhiên mọi người cần phải lưu ý khi mua sản phẩm này, cần chọn những địa chỉ uy tín để "chọn mặt gửi vàng nhé"
+[tác dụng của mật ong hoa cà phê](http://www.dacsanbanme.net/2017/10/9-tac-dung-than-ky-cua-mat-ong-hoa-ca-phe.html) rất tốt, tuy nhiên mọi người cần phải lưu ý khi mua sản phẩm này, cần chọn những địa chỉ uy tín để "chọn mặt gửi vàng nhé"
 
 Thời gian gần đây thì có rất nhiều người mang mật ong ra đường để bán, thậm chí còn mang cả tảng sáp ong theo và quảng cáo là mật ong rừng, bán với giá rất cao từ 500k-1000k, nhưng mọi người hãy thận trọng khi mua những loại này vì gần như chắc chắn rằng đây không phải là mật ong rừng, thường là mật ong nuôi, đôi khi còn là mật ong pha kém chất lượng, cẩn thận tiền mất tật mang.
 
