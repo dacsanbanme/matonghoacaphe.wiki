@@ -4,7 +4,7 @@ Mật ong hoa Cà Phê là gì?
 
 ## 1.Mật ong hoa cà phê-Loại mật đặc trưng chỉ có ở Tây Nguyên
 
-Mật ong hoa cà phê là một loại mật đặc biệt bởi mật này chỉ có được tại vùng Tây Nguyên của Việt Nam. Mật hoa cà phê có thể tìm được tại các tỉnh như: Lâm Đồng, Gia Lai, Kon Tum, Đắc lắc và Đắc Nông.
+Mật ong hoa cà phê là một loại mật đặc biệt bởi mật này chỉ có được tại vùng Tây Nguyên của Việt Nam. Mật hoa cà phê có thể tìm được tại các tỉnh như: Lâm Đồng, Gia Lai, Kon Tum, Đắc lắc và Đắc Nông.![mật ong hoa cà phê](https://3.bp.blogspot.com/-mESVzZc8bG8/Wd5G8lfiNyI/AAAAAAAAAFE/eRHx9ve85bUkDuVMOdqKMTUcl60gGqjvACLcBGAs/s640/m%25E1%25BA%25ADt%2Bong%2Bhoa%2Bc%25C3%25A0%2Bph%25C3%25AA%2B%25C4%2591%25C3%25B3ng%2Bl%25E1%25BB%258D.jpg)
 
 ## 2.Mật cà phê -Chỉ được thu vào một thời gian trong năm
 
@@ -55,7 +55,7 @@ Khi quay mật để hạn chế số ong bị chết cũng như hạn chế s�
 
 Sau khi đã đuổi hét ong thì phải cắt hết nắp đậy của sáp ong, vì mỗi khi một bọng mật đầy thì ong sẽ dùng sáp đậy nắp bọng đó lại, để bảo quản.
 Tiếp đó là cho vào máy quay ly tâm, mật sẽ được tách khỏi cầu ong.
-Tuy nhiên để sử dụng được mật hoa cà thì cần phải qua một bước nữa đó là lọc tạp chất.
+Tuy nhiên để sử dụng được [mật hoa cà](https://www.linkedin.com/pulse/mật-ong-hoa-cà-phê-đặc-sản-ban-mê/) thì cần phải qua một bước nữa đó là lọc tạp chất.
 Mỗi thùng ong sẽ để lại 1 đến 2 cầu ong còn mật để làm mồi cho ong “ham thích” với việc lấy mật của mình, đồng thời trên mỗi cầu ong thì cũng bớt lại một phần mật ở phần phía trên để ong có thể tiếp tục xây lại sáp và bổ sung mật.
 
 Ngoài mật hoa thì ong còn mang về một lượng lớn phấn hoa nữa, phấn hoa cà phê cực kỳ thơm, cũng giống như mùi hoa cà phê vậy, đây chính là nguồn thức ăn dự trữ của bầy ong sau này, các thợ nuôi phải gom lại và phơi khô.
