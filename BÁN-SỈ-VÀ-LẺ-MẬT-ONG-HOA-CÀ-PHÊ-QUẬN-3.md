@@ -1,5 +1,6 @@
 ## Chuyên cung cấp mật ong hoa cà phê tại quận 3 tphcm sỉ và lẻ.
-[mật ong hoa cà phê q3](http://www.xn--rucntynguynqun2-7jb5l87mmz4r1dao2c.vn/2017/10/mat-ong-hoa-ca-phe-tai-quan-2-tphcm-ban.html)
+[mật ong hoa cà phê q3](http://xn--rucntynguynqun3-7jb5l87mmz4r1dao2c.vn/mat-ong-hoa-ca-phe-si-va-le-tai-quan-3-tphcm/
+)
 
 Đặc Sản Ban Mê là đơn vị phân phối sỉ và lẻ mật ong hoa cà phê tại
 
@@ -47,7 +48,7 @@ Giá mật ong hoa cà phê cũng giao động tùy từng mùa phụ thuộc v�
 
 nhiều yếu tố như số lượng mật thu được, giá cả của các loại mật khác, thời điểm mua mật ......
 
-## giá sỉ và lẻ mật ong hoa cà phê
+## [sỉ và lẻ mật ong hoa cà phê quận 3](http://www.dacsanbanme.net/2017/10/mat-ong-hoa-ca-phe.html)
 Giá hiện tại của mật hoa cà phê dao động từ 300k-500k một lít.
 
 tùy thuộc số lượng người mua. tuy nhiên mọi người cũng nê để ý
